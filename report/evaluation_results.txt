@@ -1,0 +1,24 @@
+Movie Recommendation System — Evaluation Results
+Catalog size: 9737 movies
+Evaluation subset: 2000 TF-IDF vectors
+
+Hold-out test (25%, random_state=42):
+  Accuracy:  0.986
+  Precision: 0.9722
+  Recall:    0.986
+  F1-score:  0.979
+
+5-fold cross-validation (accuracy):
+  Mean ± Std: 0.985 ± 0.0042
+
+Per-fold runs:
+Run | Accuracy | Precision | Recall | F1-score
+----+----------+-----------+--------+---------
+  1 | 0.9900   | 0.9801    | 0.9900 | 0.9850
+  2 | 0.9800   | 0.9604    | 0.9800 | 0.9701
+  3 | 0.9875   | 0.9752    | 0.9875 | 0.9813
+  4 | 0.9875   | 0.9752    | 0.9875 | 0.9813
+  5 | 0.9800   | 0.9604    | 0.9800 | 0.9701
+
+Fold accuracy mean: 0.9850
+Fold accuracy std:  0.0042
